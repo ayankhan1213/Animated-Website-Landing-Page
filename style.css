@@ -1,0 +1,363 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    font-size: 16px;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    min-height: 6.8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+
+.lft {
+    width: 20%;
+    display: flex;
+    justify-content: flex-start;
+    padding: 0 5vw;
+    gap: 2vw;
+    cursor: pointer;
+}
+
+.rgt {
+    width: 80%;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0 2vw;
+}
+
+.rgt a {
+    color: black;
+    padding: 0 1vw;
+    border-right: 1px solid black;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.lastAnchor {
+    border-right: none !important;
+}
+
+.rgt a:hover {
+    color: rgba(0, 0, 0, 0.547);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4vw;
+    width: 100%;
+    min-height: 10%;
+}
+
+.linksNav {
+    display: flex;
+    gap: 2vw;
+    padding-left: 8vw;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.linksNav h4 {
+    font-weight: 400;
+    cursor: pointer;
+    transition: 0.4s;
+    font-size: 1rem;
+}
+
+.linksNav h4:hover {
+    color: rgba(0, 0, 0, 0.615);
+}
+
+.right button {
+    color: black;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.right .icons i {
+    margin-right: 10px;
+}
+
+.searchBox input {
+    border-radius: 20px;
+    padding: 5px;
+    border: none;
+    border: 1px solid #cccc;
+    width: 220px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.searchBox input:focus {
+    outline: none;
+    border: 1px solid #585858;
+}
+
+.searchBox input::placeholder {
+    padding: 0 2vw;
+}
+
+.searchBox button {
+    background: transparent;
+    border: none;
+    position: relative;
+    left: 14%;
+    cursor: pointer;
+    transition: 0.2s;
+    padding: 3px;
+    border-radius: 50%;
+}
+
+.searchBox button:hover {
+    background-color: #cccc;
+}
+
+.searchBox input {
+    caret-color: transparent;
+}
+
+.icons i {
+    padding: 5px;
+    border-radius: 50px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.icons i:hover {
+    background-color: #cccc;
+
+}
+
+.mobileView {
+    display: none;
+}
+
+.carousel-item {
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.content {
+    position: absolute;
+    bottom: -5%;
+    left: 30%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 10;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 5rem;
+    letter-spacing: -4px;
+    font-weight: bold;
+}
+
+.content h4 {
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.content button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.content button:hover {
+    background: rgba(255, 255, 255, 0.575);
+}
+
+.content1 {
+    position: absolute;
+    bottom: -5%;
+    left: 35%;
+}
+
+.content2 {
+    position: absolute;
+    left: 34%;
+}
+.cont {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.page1, .page2 {
+  position: relative;
+  width: 50%;
+  overflow: hidden;
+}
+
+.page1 img, .page2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.note {
+  position: absolute;
+  bottom: 10%;
+  left: 8%;
+  color: white;
+  z-index: 10;
+}
+
+.note h4 {
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.note h3 {
+  font-size: 1.8rem;
+  margin: 5px 0;
+}
+
+.note button {
+  padding: 8px 18px;
+  border: none;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.note button:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+#box1 ,#box2 ,#box3{
+    width: 380px;
+    height: 500px;
+    border: 1px solid black;
+    margin: 3rem 0;
+}
+.cont1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+#box1{
+    background-image: url("https://static.nike.com/a/images/f_auto/dpr_2.0,cs_srgb/h_398,c_limit/e3abb64b-d19b-478d-a0c4-f1545a974c87/nike-just-do-it.jpg");
+    background-position: center;
+    background-size: cover;
+}
+#box2{
+    background-image: url("https://static.nike.com/a/images/f_auto/dpr_2.0,cs_srgb/h_398,c_limit/b891bf09-44b4-4f86-a90a-6c3fcd029be3/nike-just-do-it.jpg");
+    background-position: center;
+    background-size: cover;
+}
+#box3{
+    background-image: url("https://static.nike.com/a/images/f_auto/dpr_2.0,cs_srgb/h_398,c_limit/d59ffdb0-0da6-4ed9-8dd7-a5c66b39fd92/nike-just-do-it.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.boxButton{
+   position: relative;
+   top: 85%;
+   left: 14%;
+}
+.boxButton button{
+    background-color: white;
+    border-radius: 1.2rem;
+    border: none;
+    padding: 0.4rem 1rem;
+    transition: 0.4s;
+}
+.boxButton button:hover{
+    background-color: rgba(255, 255, 255, 0.854);
+}
+
+.heading{
+    display: flex;
+    flex-direction: column;
+}
+.heading h2{
+    text-align: center;
+    font-size: 3.8rem;
+    letter-spacing: -3px;
+    font-weight: 800;
+}
+.heading h4{
+    text-align: center;
+    font-size: 1rem;
+    color: rgba(22, 22, 22, 0.9);
+    font-weight: 400;
+}
+.categorieSection{
+    max-width: 60%;
+    margin: auto;
+    display: flex;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+.categorieSection img{
+    width: 72px;
+}
+.categorieSection h3{
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    margin-top: 8px;
+    text-align: center;
+
+}
+.nike{
+    margin: auto;
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+.nike img{
+    margin: 3rem 0;
+}
+.nike a{
+    text-decoration: none;
+    margin-right: 20px;
+    transition: 0.3s;
+    color: black;
+}
+.nike a:hover{
+    color: rgba(108, 108, 108, 0.912);
+}
+.Links{
+    position: relative;
+    left: 12%;
+}

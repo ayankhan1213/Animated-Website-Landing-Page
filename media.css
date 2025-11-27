@@ -1,0 +1,176 @@
+@media (max-width:900px) {
+    html {
+        font-size: 12px;
+    }
+
+    header,
+    .center,
+    .icons {
+        display: none;
+    }
+
+    .mobileView {
+        display: flex;
+        gap: 2.5vw;
+        font-size: 1.5rem;
+        align-items: center;
+        color: #3d3d3d;
+    }
+
+}
+
+@media(max-width:1174px) {
+    html {
+        font-size: 14px;
+    }
+
+    .searchBox {
+        display: none;
+    }
+}
+
+
+
+@media (max-width: 1024px) {
+  .content h2 {
+    font-size: 3.5rem;
+  }
+
+  .content h4 {
+    font-size: 1rem;
+  }
+
+  .content {
+    left: 25%;
+  }
+  
+}
+
+@media (max-width: 768px) {
+  .content {
+    left: 20%;
+  }
+
+  .content h2 {
+    font-size: 2.8rem;
+  }
+
+  .content h4 {
+    font-size: 0.9rem;
+  }
+
+  .content button {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+  .cont {
+    flex-direction: column;
+  }
+
+  .page1, .page2 {
+    width: 100%;
+  }
+
+  .note {
+    bottom: 15%;
+    left: 10%;
+  }
+
+  .note h4 {
+    font-size: 1rem;
+  }
+
+  .note h3 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 40vh;
+  }
+
+  .content {
+    left: 50%;
+    bottom: 2%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+  }
+
+  .content h2 {
+    font-size: 2rem;
+    letter-spacing: -1px;
+  }
+
+  .content h4 {
+    font-size: 0.8rem;
+  }
+
+  .content button {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+  .note {
+    bottom: 12%;
+    left: 7%;
+  }
+
+  .note h4 {
+    font-size: 0.9rem;
+  }
+
+  .note h3 {
+    font-size: 1.2rem;
+  }
+
+  .note button {
+    padding: 6px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .content h2 {
+    font-size: 2rem;
+  }
+  .content{
+    bottom: 2%;
+  }
+
+  .content h4 {
+    font-size: 0.75rem;
+  }
+
+  .content button {
+    padding: 6px 14px;
+    font-size: 0.75rem;
+  }
+  #box1 ,#box2 ,#box3{
+    margin: 0.2rem 0;
+
+  }
+  .boxButton{
+   position: relative;
+   top: 86%;
+   left: 10%;
+}
+}
+
+@media (max-width:499px){
+  .categories{
+    margin: 2rem 0;
+  }
+  .heading h2{
+    font-size: 2.6rem;
+    letter-spacing: -2px;
+  }
+  .heading h4{
+    font-size: 0.6rem;
+  }
+  .cat1,.cat2,.cat3,.cat4,.cat5{
+    display: none;
+  }
+  .ssec2 .cat1,.cat2,.cat3,.cat4,.cat5{
+    display: none;
+  }
+}
